@@ -1,9 +1,9 @@
-translations[334]{no,id,name,author,lang,script,dir,path,has_footnotes}:
+translations[339]{no,id,name,author,lang,script,dir,path,has_footnotes}:
 1,amharic-zain,Zain,Muhammad Zain Zahir al-Din Khaleel,amharic,Ge'ez,ltr,translations/amharic-zain,false
 2,assamese-rafeequl-rahman,Shaykh Rafiqul Islam Habibur Rahman,Shaykh Rafiqul Islam Habibur Rahman,assamese,Assamese,ltr,translations/assamese-rafeequl-rahman,false
 3,avar-magomedov,Magomed Magomedov,Magomed Magomedov,avar,Cyrillic,ltr,translations/avar-magomedov,true
 4,azerbaijani-musayev,Alikhan Musayev,Alikhan Musayev,azerbaijani,Latin,ltr,translations/azerbaijani-musayev,false
-5,bambara-kanti,Suleiman Kante,Suleiman Kante,n-ko,Nko,rtl,translations/bambara-kanti,false
+5,bambara-kanti,Suleiman Kante,Suleiman Kante,bambara,Nko,rtl,translations/bambara-kanti,false
 6,bengali-fathul-majid,Fathul Majid,Sheikh Shahidullah Khan Madani,bengali,Bengali,ltr,translations/bengali-fathul-majid,false
 7,bengali-rawai,Rawai Al-bayan,Noorbadie Al-Bayan Institute,bengali,Bengali,ltr,translations/bengali-rawai,false
 8,bengali-taisirul,Taisirul Quran,Professor Mohammad Mozammel Haque,bengali,Bengali,ltr,translations/bengali-taisirul,false
@@ -26,7 +26,7 @@ translations[334]{no,id,name,author,lang,script,dir,path,has_footnotes}:
 25,finnish-bore,Böre,Z.I. Ahsen Böre,finnish,Latin,ltr,translations/finnish-bore,false
 26,french-maash,Rashid Maash,Rashid Maash,french,Latin,ltr,translations/french-maash,true
 27,french-montada,Montada Islamic Foundation,Montada Islamic Foundation,french,Latin,ltr,translations/french-montada,true
-28,manding-jani,Baba Mamady Jani,Baba Mamady Jani,manding,Nko,ltr,translations/manding-jani,false
+28,manding-jani,Baba Mamady Jani,Baba Mamady Jani,manding,Nko,rtl,translations/manding-jani,false
 29,greek-al-muntada,Al-Muntada,Al-Muntada Al-Islami,greek,Latin,ltr,translations/greek-al-muntada,false
 30,hindi-azizul-haque,Maulana Azizul Haque al-Umari,Maulana Azizul Haque al-Umari,hindi,Devanagari,ltr,translations/hindi-azizul-haque,true
 31,marathi-shafi-ansari,Shafi Ansari,Mufti Muhammad Shafi,marathi,Devanagari,ltr,translations/marathi-shafi-ansari,false
@@ -92,7 +92,7 @@ translations[334]{no,id,name,author,lang,script,dir,path,has_footnotes}:
 91,urdu-jalandhari,Fatah Muhammad Jalandhari (Alt),Fatah Muhammad Jalandhari,urdu,Arabic,rtl,translations/urdu-jalandhari,false
 92,urdu-junagarhi,Maulana Muhammad Junagarhi,Maulana Muhammad Junagarhi,urdu,Arabic,rtl,translations/urdu-junagarhi,true
 93,urdu-tafheem-ul-quran,Tafheem e Qur'an - Syed Abu Ali Maududi,Syed Abu Ali Maududi,urdu,Arabic,rtl,translations/urdu-tafheem-ul-quran,true
-94,urdu-qutb,Fe Zilal al-Qur'an,Sayyid Ibrahim Qutb,urdu,Arabic,rtl,translations/urdu-qutb,false
+94,urdu-qutb,Fi Zilal al-Quran,Sayyid Qutb,urdu,Arabic,rtl,translations/urdu-qutb,false
 95,english-taqi-usmani,Mufti Muhammad Taqi Usmani,Mufti Muhammad Taqi Usmani,english,Latin,ltr,translations/english-taqi-usmani,false
 96,urdu-usmani,Shaykh al-Hind Mahmud al-Hasan,Shaykh al-Hind Mahmud al-Hasan,urdu,Arabic,rtl,translations/urdu-usmani,true
 97,urdu-wahiduddin,Maulana Wahiduddin Khan,Maulana Wahiduddin Khan,urdu,Arabic,rtl,translations/urdu-wahiduddin,false
@@ -104,15 +104,15 @@ translations[334]{no,id,name,author,lang,script,dir,path,has_footnotes}:
 103,dutch-keyzer,Keyzer,Keyzer,dutch,Latin,ltr,translations/dutch-keyzer,false
 104,dutch-leemhuis,Fred Leemhuis (Simple),Fred Leemhuis,dutch,Latin,ltr,translations/dutch-leemhuis,false
 105,acehnese-tg-k-h-mahjiddin-jusuf,Tg K H Mahjiddin Jusuf,Tg K H Mahjiddin Jusuf,acehnese,Latin,ltr,translations/acehnese-tg-k-h-mahjiddin-jusuf,false
-106,afar-hamza,Hamza,Hamza,afar,Latin,ltr,translations/afar-hamza,false
+106,afar-hamza,Mahmoud Abdulqader Hamza,Mahmoud Abdulqader Hamza,afar,Latin,ltr,translations/afar-hamza,false
 107,afrikaans-imam-m-a-baker,Imam M A Baker,Imam M A Baker,afrikaans,Latin,ltr,translations/afrikaans-imam-m-a-baker,false
-108,albanian-feti-mehdiu,Albanian,Feti Mehdiu,albanian,Latin,ltr,translations/albanian-feti-mehdiu,false
+108,albanian-feti-mehdiu,Feti Mehdiu,Feti Mehdiu,albanian,Latin,ltr,translations/albanian-feti-mehdiu,false
 109,albanian-hasan-efendi-nahi,Hasan Efendi Nahi,Hasan Efendi Nahi,albanian,Latin,ltr,translations/albanian-hasan-efendi-nahi,false
 110,albanian-sherif-ahmeti,Albanian Translation,Sherif Ahmeti,albanian,Latin,ltr,translations/albanian-sherif-ahmeti,false
 111,arabic-asseraj,Asseraj,Asseraj,arabic,Arabic,rtl,translations/arabic-asseraj,true
-112,azerbaijani-vasim-mammadaliyev,Azerbaijani,Vasim Məmmədəliyev & Ziya Bünyadov,azerbaijani,Latin,ltr,translations/azerbaijani-vasim-mammadaliyev,false
+112,azerbaijani-vasim-mammadaliyev,Vasim Məmmədəliyev & Ziya Bünyadov,Vasim Məmmədəliyev & Ziya Bünyadov,azerbaijani,Latin,ltr,translations/azerbaijani-vasim-mammadaliyev,false
 113,bengali-abu-bakr-muhammad-zakaria,Dr. Abu Bakr Muhammad Zakaria,Dr. Abu Bakr Muhammad Zakaria,bengali,Bengali,ltr,translations/bengali-abu-bakr-muhammad-zakaria,false
-114,bengali-mufti-taqi-usmani,Mufti Muhammad Taqi Usmani,Mufti Muhammad Taqi Usmani,bengali,Bengali,ltr,translations/bengali-mufti-taqi-usmani,false
+114,bengali-mufti-taqi-usmani,Mufti Muhammad Taqi Usmani,Mufti Muhammad Taqi Usmani,bengali,Bengali,ltr,translations/bengali-mufti-taqi-usmani,true
 115,bengali-muhiuddin-khan,Muhiuddin Khan,Muhiuddin Khan,bengali,Bengali,ltr,translations/bengali-muhiuddin-khan,false
 116,bengali-mujibur-rahman,Sheikh Mujibur Rahman,Darussalaam Publication,bengali,Bengali,ltr,translations/bengali-mujibur-rahman,false
 117,bengali-zohurul-hoque,Zohurul Hoque,Zohurul Hoque,bengali,Bengali,ltr,translations/bengali-zohurul-hoque,false
@@ -124,9 +124,9 @@ translations[334]{no,id,name,author,lang,script,dir,path,has_footnotes}:
 123,chewa-al-haji-yusuf-muhammad,Al Haji Yusuf Muhammad,al Haji Yusuf Muhammad,chewa,Latin,ltr,translations/chewa-al-haji-yusuf-muhammad,false
 124,chinese-ma-zhong-gang,Ma Zhong Gang,Ma Zhong Gang,chinese,Chinese,ltr,translations/chinese-ma-zhong-gang,false
 125,croatian-mustafa-mlivo,Mustafa Mlivo,Mustafa Mlivo,croatian,Latin,ltr,translations/croatian-mustafa-mlivo,false
-126,dagbani-muhammad-baba-ghtani,Muhammad Baba Ghtani,Muhammad Baba Ghtani,dagbani,Latin,ltr,translations/dagbani-muhammad-baba-ghtani,false
+126,dagbani-muhammad-baba-ghutubo,Muhammad Baba Ghutubo,Muhammad Baba Ghutubo,dagbani,Latin,ltr,translations/dagbani-muhammad-baba-ghutubo,false
 127,dari-mawlawi-muhammad-anwar-badkhashani,Mawlawi Muhammad Anwar Badkhashani,Mawlawi Muhammad Anwar Badkhashani,dari,Arabic,rtl,translations/dari-mawlawi-muhammad-anwar-badkhashani,false
-128,dayak-kanayatn-rowwad,Rwwad Centre for Translation,Rwwad Centre for Translation,dayak,Latin,ltr,translations/dayak-kanayatn-rowwad,false
+128,dayak-kanayatn-rowwad,Rowwad Translation Center,Rowwad Translation Center,dayak,Latin,ltr,translations/dayak-kanayatn-rowwad,false
 129,divehi-officeofthepres,Office of the president of Maldives,Office of the president of Maldives,divehi,Thaana,rtl,translations/divehi-officeofthepres,false
 130,dutch-center,Islamic Center,Islamic Center,dutch,Latin,ltr,translations/dutch-center,true
 131,dutch-soedewo,Soedewo,Soedewo,dutch,Latin,ltr,translations/dutch-soedewo,false
@@ -138,7 +138,7 @@ translations[334]{no,id,name,author,lang,script,dir,path,has_footnotes}:
 137,english-aisha-bewley,Aisha Bewley,Aisha Bewley,english,Latin,ltr,translations/english-aisha-bewley,false
 138,english-al-bilal-muhammad,Al Bilal Muhammad,Al Bilal Muhammad,english,Latin,ltr,translations/english-al-bilal-muhammad,false
 139,english-ali-bakhtiarinejad,Ali Bakhtiarinejad,Ali Bakhtiarinejad,english,Latin,ltr,translations/english-ali-bakhtiarinejad,false
-140,english-ali-quli-qarai,Ali Quli Qarai (Rwwad),Ali Quli Qarai,english,Latin,ltr,translations/english-ali-quli-qarai,false
+140,english-ali-quli-qarai,Ali Quli Qarai (Rowwad),Ali Quli Qarai,english,Latin,ltr,translations/english-ali-quli-qarai,false
 141,english-ali-unal,Ali Unal,Ali Unal,english,Latin,ltr,translations/english-ali-unal,false
 142,english-almuntakhabfita,Almuntakhabfita,Al-Muntakhab Fita,english,Latin,ltr,translations/english-almuntakhabfita,false
 143,english-dr-kamal-omar,Dr Kamal Omar,Dr. Kamal Omar,english,Latin,ltr,translations/english-dr-kamal-omar,false
@@ -161,7 +161,7 @@ translations[334]{no,id,name,author,lang,script,dir,path,has_footnotes}:
 160,english-saheeh-international,Saheeh International,Saheeh International,english,Latin,ltr,translations/english-saheeh-international,true
 161,english-shabbir-ahmed,Shabbir Ahmed,Shabbir Ahmed,english,Latin,ltr,translations/english-shabbir-ahmed,false
 162,english-syed-vickar-ahamed,Syed Vickar Ahamed,Syed Vickar Ahamed,english,Latin,ltr,translations/english-syed-vickar-ahamed,false
-163,english-talal-itani,Talal Itani (Rwwad),Talal Itani,english,Latin,ltr,translations/english-talal-itani,false
+163,english-talal-itani,Talal Itani (Rowwad),Talal Itani,english,Latin,ltr,translations/english-talal-itani,false
 164,english-the-monotheist-group,The Monotheist Group,The Monotheist Group (Team),english,Latin,ltr,translations/english-the-monotheist-group,false
 165,english-the-study-quran,The Study Quran,The Study Quran Editorial Team,english,Latin,ltr,translations/english-the-study-quran,false
 166,english-wahiduddin-khan,Wahiduddin Khan,Wahiduddin Khan,english,Latin,ltr,translations/english-wahiduddin-khan,false
@@ -169,7 +169,7 @@ translations[334]{no,id,name,author,lang,script,dir,path,has_footnotes}:
 168,filipino-wwwislamhouseco,Islamhouse Team,Islamhouse Team,filipino,Latin,ltr,translations/filipino-wwwislamhouseco,false
 169,french-muhammad-hamidullah,Muhammad Hamidullah,Muhammad Hamidullah,french,Latin,ltr,translations/french-muhammad-hamidullah,true
 170,french-shahnaz-saidi-benbetka,Shahnaz Saidi Benbetka,Shahnaz Saidi Benbetka,french,Latin,ltr,translations/french-shahnaz-saidi-benbetka,false
-171,fulah-rowadtranslatio,Rwwad Centre for Translation,Rwwad Centre for Translation,fulah,Latin,ltr,translations/fulah-rowadtranslatio,false
+171,fulah-rowwad,Rowwad Translation Center,Rowwad Translation Center,fulah,Latin,ltr,translations/fulah-rowwad,false
 172,ganda-fareeq-musa,African Development Foundation,African Development Foundation,ganda,Latin,ltr,translations/ganda-fareeq-musa,false
 173,german-abu-rida-muhammad-ibn-ahmad,Abu Reda Muhammad ibn Ahmad,Abu Reda Muhammad ibn Ahmad,german,Latin,ltr,translations/german-abu-rida-muhammad-ibn-ahmad,false
 174,german-adel-theodor-khoury,Adel Theodor Khoury,Adel Theodor Khoury,german,Latin,ltr,translations/german-adel-theodor-khoury,false
@@ -198,9 +198,9 @@ translations[334]{no,id,name,author,lang,script,dir,path,has_footnotes}:
 197,malayalam-kunhi,Malayalam Translation(Abdul Hameed and Kunhi),Cheriyamundam Abdul Hameed and Kunhi Mohammed Parappoor,malayalam,Malayalam,ltr,translations/malayalam-kunhi,true
 198,maltese-martin-r-zammit,Martin R Zammit,Martin R Zammit,maltese,Latin,ltr,translations/maltese-martin-r-zammit,false
 199,maranao-guro-alim-saromantang,Guro Alim Saromantang (Simple),Guro Alim Saromantang,maranao,Latin,ltr,translations/maranao-guro-alim-saromantang,false
-200,n-ko-karamo-baba-mamadi-jani,Karamo Baba Mamadi Jani,Karamo Baba Mamadi Jani,n-ko,Nko,rtl,translations/n-ko-karamo-baba-mamadi-jani,false
+200,n-ko-karamo-baba-mamadi-jani,Karamo Baba Mamadi Jani,Karamo Baba Mamadi Jani,manding,Nko,rtl,translations/n-ko-karamo-baba-mamadi-jani,false
 201,oromo-ababor,Gali Ababor,Gali Ababor,oromo,Latin,ltr,translations/oromo-ababor,true
-202,punjabi-sharif-kunjahi,Sharif Kunjahi Translation,Sharif Kunjahi,punjabi,Arabic,rtl,translations/punjabi-sharif-kunjahi,false
+202,punjabi-sharif-kunjahi,Sharif Kunjahi,Sharif Kunjahi,punjabi,Arabic,rtl,translations/punjabi-sharif-kunjahi,false
 203,pashto-abdul-wali-khan,Abdul Wali Khan,Abdul Wali Khan,pashto,Arabic,rtl,translations/pashto-abdul-wali-khan,false
 204,persian-ih,IslamHouse.com,IslamHouse.com,persian,Arabic,rtl,translations/persian-ih,false
 205,persian-sayyed-jalaloddin-mojtabavi,Mojtabavi,Sayyed Jalaloddin Mojtabavi,persian,Arabic,rtl,translations/persian-sayyed-jalaloddin-mojtabavi,false
@@ -216,17 +216,17 @@ translations[334]{no,id,name,author,lang,script,dir,path,has_footnotes}:
 215,spanish-abdul-qader-mouheddine,Abdul Qader Mouheddine,Abdul Qader Mouheddine,spanish,Latin,ltr,translations/spanish-abdul-qader-mouheddine,false
 216,spanish-muhammad-asad,Muhammad Asad,Muhammad Asad,spanish,Latin,ltr,translations/spanish-muhammad-asad,false
 217,spanish-raul-gonzalez-bornez,Raul Gonzalez Bornez,Raul Gonzalez Bornez,spanish,Latin,ltr,translations/spanish-raul-gonzalez-bornez,false
-218,tagalog-rwwad,Dar Al-Salam Center,Dar Al-Salam Center,tagalog,Latin,ltr,translations/tagalog-rwwad,true
+218,tagalog-rowwad,Rowwad Translation Center,Rowwad Translation Center,tagalog,Latin,ltr,translations/tagalog-rowwad,true
 219,tajik-khojamirov,Khojamirov (Simple),Khojamirov,tajik,Cyrillic,ltr,translations/tajik-khojamirov,false
 220,tamil-omar-brief,Omar Brief,Omar Brief,tamil,Tamil,ltr,translations/tamil-omar-brief,false
 221,telugu-abdul-raheem,Maulana Abder-Rahim ibn Muhammad,Maulana Abder-Rahim ibn Muhammad,telugu,Telugu,ltr,translations/telugu-abdul-raheem,true
-222,turkish-abdulbakigolpin,Abdulbaki Golpin,Abdul Baki Gölpınarlı,turkish,Latin,ltr,translations/turkish-abdulbakigolpin,false
+222,turkish-abdulbakigolpin,Abdulbaki Gölpınarlı,Abdul Baki Gölpınarlı,turkish,Latin,ltr,translations/turkish-abdulbakigolpin,false
 223,turkish-alifikriyavuz,Ali Fikri Yavuz,Ali Fikri Yavuz,turkish,Latin,ltr,translations/turkish-alifikriyavuz,false
 224,turkish-celalyldrm,Celal Yildirim,Celal Yıldırım,turkish,Latin,ltr,translations/turkish-celalyldrm,false
 225,turkish-diyanetvakfi,Diyanet Vakfi,Diyanet Vakfı,turkish,Latin,ltr,translations/turkish-diyanetvakfi,false
 226,turkish-edipyuksel,Edip Yuksel,Edip Yüksel,turkish,Latin,ltr,translations/turkish-edipyuksel,false
 227,turkish-fizilalilkuran,Fi Zilal al-Quran,Sayyid Qutb,turkish,Latin,ltr,translations/turkish-fizilalilkuran,false
-228,turkish-hasanbasricanta,Hasan Basri Canta,Hasan Basri Çantay,turkish,Latin,ltr,translations/turkish-hasanbasricanta,false
+228,turkish-hasanbasricanta,Hasan Basri Çantay,Hasan Basri Çantay,turkish,Latin,ltr,translations/turkish-hasanbasricanta,false
 229,turkish-ibnikesir,Ibn Kesir,Ibn Kathir,turkish,Latin,ltr,translations/turkish-ibnikesir,false
 230,turkish-iskenderalimihr,Iskender Ali Mihr,İskender Ali Mihr,turkish,Latin,ltr,translations/turkish-iskenderalimihr,false
 231,turkish-muhammedesed,Muhammad Asad,Muhammed Esed,turkish,Latin,ltr,translations/turkish-muhammedesed,false
@@ -243,43 +243,43 @@ translations[334]{no,id,name,author,lang,script,dir,path,has_footnotes}:
 242,urdu-zeeshan-jawadi,Syed Zeeshan Haider Jawadi,Syed Zeeshan Haider Jawadi,urdu,Arabic,rtl,translations/urdu-zeeshan-jawadi,false
 243,uzbek-muhammad-sodik-muhammad-yusuf,Muhammad Sodik Muhammad Yusuf,Muhammad Sodik Muhammad Yusuf,uzbek,Latin,ltr,translations/uzbek-muhammad-sodik-muhammad-yusuf,false
 244,vietnamese-hasan-abdul-karim,Hasan Abdul-Karim,Hasan Abdul-Karim,vietnamese,Latin,ltr,translations/vietnamese-hasan-abdul-karim,false
-245,vietnamese-rwwad,Vietnamese Ruwwad Center,Translation Pioneers Center,vietnamese,Latin,ltr,translations/vietnamese-rwwad,false
+245,vietnamese-rowwad,Rowwad Translation Center,Rowwad Translation Center,vietnamese,Latin,ltr,translations/vietnamese-rowwad,false
 246,xhosa-imaam-ismaaeel-ngqoyiyana,Imaam Ismaeel Ngqoyiyana,Imaam Ismaeel Ngqoyiyana,xhosa,Latin,ltr,translations/xhosa-imaam-ismaaeel-ngqoyiyana,false
 247,yau-muhammad-bin-abdul-hamid-silika,Muhammad Bin Abdul Hamid Silika (Alt),Muhammad Bin Abdul Hamid Silika,yau,Latin,ltr,translations/yau-muhammad-bin-abdul-hamid-silika,false
 248,zulu-iqembu-lezifundiswa,Iqembu Lezifundiswa,Iqembu Lezifundiswa,zulu,Latin,ltr,translations/zulu-iqembu-lezifundiswa,false
-249,urdu-tahir-ul-qadri,Dr. Tahir ul Qadri,Dr. Tahir ul Qadri,urdu,Arabic,rtl,translations/urdu-tahir-ul-qadri,false
+249,urdu-tahir-ul-qadri,Dr. Tahir ul Qadri,Dr. Tahir ul Qadri,urdu,Arabic,rtl,translations/urdu-tahir-ul-qadri,true
 250,urdu-kanzul-iman,Kanzul Iman,Ahmed Raza Khan Barelvi,urdu,Arabic,rtl,translations/urdu-kanzul-iman,false
 251,english-tafheem-ul-quran-simple,A. Maududi (Tafhim commentary),Sayyid Abul Ala Maududi,english,Latin,ltr,translations/english-tafheem-ul-quran-simple,true
 252,indonesian-sabiq,The Sabiq Company,The Sabiq company,indonesian,Latin,ltr,translations/indonesian-sabiq,false
 253,russian-abu-adel,Abu Adel (Notes),Abu Adel,russian,Cyrillic,ltr,translations/russian-abu-adel,false
-254,russian-awqaf-egypt,Ministry of Awqaf (Egypt),Ministry of Awqaf (Egypt),russian,Cyrillic,ltr,translations/russian-awqaf-egypt,true
+254,russian-awqaf-egypt,Ministry of Awqaf Egypt,Ministry of Awqaf Egypt,russian,Cyrillic,ltr,translations/russian-awqaf-egypt,true
 255,urdu-hassan-rizvi,Dr. Hasan Rizvi,Dr. Hasan Rizvi,urdu,Arabic,rtl,translations/urdu-hassan-rizvi,false
 256,urdu-pir-karam-shah,Zia ul Quran,Pir Muhammad Karam Shah al-Azhari,urdu,Arabic,rtl,translations/urdu-pir-karam-shah,false
-257,english-maarif-ul-quran,Maarif Ul Quran (Tafsir),Mufti Muhammad Shafi,english,Latin,ltr,translations/english-maarif-ul-quran,0
-258,turkish-dar-al-salam,Dar Al Salam,Dar Al-Salam Center,turkish,Bengali,ltr,translations/turkish-dar-al-salam,0
-259,english-fadel-soliman,Fadel Soliman,Fadel Soliman,english,Latin,ltr,translations/english-fadel-soliman,0
-260,romanian-azzizbek-asadullah,Azzizbek Asadullah,Azzizbek Asadullah,romanian,Latin,ltr,translations/romanian-azzizbek-asadullah,0
-261,punjabi-roshan-kakar,Roshan Kakar Translation,Roshan Kakar,punjabi,Arabic,rtl,translations/punjabi-roshan-kakar,false
-262,english-miraneesuddin,Mir Aneesuddin,Mir Aneesuddin,english,Latin,ltr,translations/english-miraneesuddin,0
+257,english-maarif-ul-quran,Maarif Ul Quran (Tafsir),Mufti Muhammad Shafi,english,Latin,ltr,translations/english-maarif-ul-quran,false
+258,turkish-dar-al-salam,Dar Al Salam,Dar Al-Salam Center,turkish,Latin,ltr,translations/turkish-dar-al-salam,false
+259,english-fadel-soliman,Fadel Soliman Bridges Translation,Fadel Soliman,english,Latin,ltr,translations/english-fadel-soliman,true
+260,romanian-azzizbek-asadullah,Azzizbek Asadullah,Azzizbek Asadullah,romanian,Latin,ltr,translations/romanian-azzizbek-asadullah,false
+261,punjabi-roshan-kakar,Punjabi (Shahmukhi) Translation,Roshan Kakar,punjabi,Arabic,rtl,translations/punjabi-roshan-kakar,false
+262,english-miraneesuddin,Mir Aneesuddin,Mir Aneesuddin,english,Latin,ltr,translations/english-miraneesuddin,false
 263,english-mustafakhattaba,Mustafa Khattab (Allah Edition),Mustafa Khattab Allah Edition,english,Latin,ltr,translations/english-mustafakhattaba,false
-264,english-rowwadtranslati,Rowwad Translation Center,Rowwad Translation Center,english,Latin,ltr,translations/english-rowwadtranslati,0
-265,persian-abdolmohammaday,Abdolmohammad Ayati,Abdolmohammad Ayati,persian,Arabic,rtl,translations/persian-abdolmohammaday,0
-266,persian-abolfazlbahramp,Abolfazl Bahrampour,Abolfazl Bahrampour,persian,Arabic,rtl,translations/persian-abolfazlbahramp,0
-267,persian-bahaoddinkhorra,Baha Oddin Khorramshahi,Baha Oddin Khorramshahi,persian,Arabic,rtl,translations/persian-bahaoddinkhorra,0
-268,persian-hussainansarian,Hussain Ansarian,Hussain Ansarian,persian,Arabic,rtl,translations/persian-hussainansarian,0
-269,persian-mahdielahighoms,Mahdi Elahi Ghomshei,Mahdi Elahi Ghomshei,persian,Arabic,rtl,translations/persian-mahdielahighoms,0
-270,persian-mohammadkazemmo,Mohammad Kazem Moezzi,Mohammad Kazem Moezzi,persian,Arabic,rtl,translations/persian-mohammadkazemmo,0
-271,persian-mohammadmahdifo,Mohammad Mahdi Fooladvand,Mohammad Mahdi Fooladvand,persian,Arabic,rtl,translations/persian-mohammadmahdifo,0
-272,persian-mohammadsadeqit,Mohammad Sadeqi Tehrani,Mohammad Sadeqi Tehrani,persian,Arabic,rtl,translations/persian-mohammadsadeqit,0
-273,persian-mohsengharaati,Mohsen Gharaati,Mohsen Gharaati,persian,Arabic,rtl,translations/persian-mohsengharaati,0
-274,persian-mostafakhorramd,Mostafa Khorramdel,Mostafa Khorramdel,persian,Arabic,rtl,translations/persian-mostafakhorramd,0
-275,persian-nasermakaremshi,Naser Makarem Shirazi,Naser Makarem Shirazi,persian,Arabic,rtl,translations/persian-nasermakaremshi,0
-276,turkish-ademugur,Adem Ugur,Adem Ugur,turkish,Latin,ltr,translations/turkish-ademugur,0
-277,turkish-alibulac,Ali Bulac,Ali Bulac,turkish,Latin,ltr,translations/turkish-alibulac,0
-278,turkish-gultekinonan,Gultekin Onan,Gultekin Onan,turkish,Latin,ltr,translations/turkish-gultekinonan,0
-279,turkish-latinalphabet,Latin Alphabet,Latin Alphabet,turkish,Latin,ltr,translations/turkish-latinalphabet,0
-280,turkish-muhammetabay,Muhammet Abay,Muhammet Abay,turkish,Latin,ltr,translations/turkish-muhammetabay,0
-281,turkish-wwwislamhouseco,IslamHouse.com,IslamHouse.com,turkish,Latin,ltr,translations/turkish-wwwislamhouseco,0
+264,english-rowwad,Rowwad Translation Center,Rowwad Translation Center,english,Latin,ltr,translations/english-rowwad,false
+265,persian-abdolmohammaday,Abdolmohammad Ayati,Abdolmohammad Ayati,persian,Arabic,rtl,translations/persian-abdolmohammaday,false
+266,persian-abolfazlbahramp,Abolfazl Bahrampour,Abolfazl Bahrampour,persian,Arabic,rtl,translations/persian-abolfazlbahramp,false
+267,persian-bahaoddinkhorra,Baha Oddin Khorramshahi,Baha Oddin Khorramshahi,persian,Arabic,rtl,translations/persian-bahaoddinkhorra,false
+268,persian-hussainansarian,Hussain Ansarian,Hussain Ansarian,persian,Arabic,rtl,translations/persian-hussainansarian,false
+269,persian-mahdielahighoms,Mahdi Elahi Ghomshei,Mahdi Elahi Ghomshei,persian,Arabic,rtl,translations/persian-mahdielahighoms,false
+270,persian-mohammadkazemmo,Mohammad Kazem Moezzi,Mohammad Kazem Moezzi,persian,Arabic,rtl,translations/persian-mohammadkazemmo,false
+271,persian-mohammadmahdifo,Mohammad Mahdi Fooladvand,Mohammad Mahdi Fooladvand,persian,Arabic,rtl,translations/persian-mohammadmahdifo,false
+272,persian-mohammadsadeqit,Mohammad Sadeqi Tehrani,Mohammad Sadeqi Tehrani,persian,Arabic,rtl,translations/persian-mohammadsadeqit,false
+273,persian-mohsengharaati,Mohsen Gharaati,Mohsen Gharaati,persian,Arabic,rtl,translations/persian-mohsengharaati,false
+274,persian-mostafakhorramd,Mostafa Khorramdel,Mostafa Khorramdel,persian,Arabic,rtl,translations/persian-mostafakhorramd,false
+275,persian-nasermakaremshi,Naser Makarem Shirazi,Naser Makarem Shirazi,persian,Arabic,rtl,translations/persian-nasermakaremshi,false
+276,turkish-ademugur,Adem Ugur,Adem Ugur,turkish,Latin,ltr,translations/turkish-ademugur,false
+277,turkish-alibulac,Ali Bulac,Ali Bulac,turkish,Latin,ltr,translations/turkish-alibulac,false
+278,turkish-gultekinonan,Gultekin Onan,Gultekin Onan,turkish,Latin,ltr,translations/turkish-gultekinonan,false
+279,turkish-latinalphabet,Latin Alphabet,Latin Alphabet,turkish,Latin,ltr,translations/turkish-latinalphabet,false
+280,turkish-muhammetabay,Muhammet Abay,Muhammet Abay,turkish,Latin,ltr,translations/turkish-muhammetabay,false
+281,turkish-wwwislamhouseco,IslamHouse.com,IslamHouse.com,turkish,Latin,ltr,translations/turkish-wwwislamhouseco,false
 282,amharic-sadiq-sani,Sadiq and Sani,Muhammed Sadiq and Muhammed Sani Habib,amharic,Ge'ez,ltr,translations/amharic-sadiq-sani,false
 283,arabic-abdur-rehman-tahir,Arabic Abdur Rehman Tahir Misbahul Quran,Professor Abdur Rehman Tahir,arabic,Arabic,rtl,translations/arabic-abdur-rehman-tahir,false
 284,punjabi-hadayat-ullah,Punjabi Hadayat Ullah Digital,Hadayat Ullah,punjabi,Arabic,rtl,translations/punjabi-hadayat-ullah,false
@@ -298,7 +298,7 @@ translations[334]{no,id,name,author,lang,script,dir,path,has_footnotes}:
 297,urdu-shah-rafi-ud-din,Shah Rafi ud Din,Shah Rafi ud Din,urdu,Arabic,rtl,translations/urdu-shah-rafi-ud-din,false
 298,english-ahmed-raza-khan,English Ahmed Raza Khan Kanzul Imaan,Ahmed Raza Khan,english,Latin,ltr,translations/english-ahmed-raza-khan,false
 299,english-mustafakhattabg,Mustafa Khattab God Edition,Mustafa Khattab God Edition,english,Latin,ltr,translations/english-mustafakhattabg,false
-300,english-ummmuhammad,eng-ummmuhammad,Umm Muhammad,english,Latin,ltr,translations/english-ummmuhammad,false
+300,english-ummmuhammad,Umm Muhammad,Umm Muhammad,english,Latin,ltr,translations/english-ummmuhammad,false
 301,portuguese-samir-el-hayek,Samir El Hayek (Simple),Samir El Hayek,portuguese,Latin,ltr,translations/portuguese-samir-el-hayek,false
 302,romanian-grigore,Grigore,George Grigore,romanian,Latin,ltr,translations/romanian-grigore,false
 303,romanian-rowwad,Rowwad Translation Center,Rowwad Translation Center,romanian,Latin,ltr,translations/romanian-rowwad,true
@@ -326,10 +326,15 @@ translations[334]{no,id,name,author,lang,script,dir,path,has_footnotes}:
 325,armenian-noubar-kilislian,Noubar Kilislian,Noubar Kilislian,armenian,Armenian,ltr,translations/armenian-noubar-kilislian,false
 326,spanish-melara,Antonio Melara Navío,Antonio Melara Navío,spanish,Latin,ltr,translations/spanish-melara,true
 327,akan-harun-ismail,Harun Ismail,Shaykh Harun Ismail,akan,Latin,ltr,translations/akan-harun-ismail,false
-328,sindhi-maududi,Tafheem-ul-Quran (Maududi),Sayyid Abul A'la Maududi,sindhi,Arabic,rtl,translations/sindhi-maududi,false
+328,sindhi-maududi,Tafheem-ul-Quran (Sindhi),Syed Abul A'la Maududi (Trans. Prof. Ameeruddin Mahar),sindhi,Arabic,rtl,translations/sindhi-maududi,false
 329,urdu-farhat-hashmi,Urdu Word-by-Word Translation & Explanation,Dr. Farhat Hashmi,urdu,Arabic,rtl,translations/urdu-farhat-hashmi,false
 330,balochi-qazi-abdul-samad-sarbazi,Tebyan-ul-Furqan (Balochi Translation & Tafsir),Hazrat Allama Qazi Abdul Samad Sarbazi,balochi,Arabic,rtl,translations/balochi-qazi-abdul-samad-sarbazi,true
 331,persian-shah-waliullah,Fath-ur-Rahman,Shah Waliullah Dehlawi,persian,Arabic,rtl,translations/persian-shah-waliullah,false
 332,potohari-raja-sharif-shaad,Pothohari Translation,Raja Muhammad Sharif Shad,potohari,Arabic,rtl,translations/potohari-raja-sharif-shaad,false
 333,pashto-zakaria,Zakaria Abulsalam,Abdul Wali Khan,pashto,Arabic,rtl,translations/pashto-zakaria,false
 334,gojri-dr-rafique-anjum,Gojri Translation,Dr. Mohammad Rafique Anjum,gojri,Arabic,rtl,translations/gojri-dr-rafique-anjum,false
+335,telugu-vision,Vision Telugu Translation,Vision Publications,telugu,Telugu,ltr,translations/telugu-vision,false
+336,urdu-fi-zilal,Fi Zilal al-Quran,Sayyid Qutb,urdu,Arabic,rtl,translations/urdu-fi-zilal,false
+337,urdu-jalandhari-api,Fatah Muhammad Jalandhari (API),Fatah Muhammad Jalandhari,urdu,Arabic,rtl,translations/urdu-jalandhari-api,false
+338,urdu-junagarhi-api,Maulana Muhammad Junagarhi (API),Maulana Muhammad Junagarhi,urdu,Arabic,rtl,translations/urdu-junagarhi-api,false
+339,urdu-pir-karam-2,Zia ul Quran (Alternate),Pir Muhammad Karam Shah al-Azhari,urdu,Arabic,rtl,translations/urdu-pir-karam-2,false
