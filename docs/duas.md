@@ -6,7 +6,7 @@ The `duas` resource provides the complete Hisnul Muslim (Fortress of the Muslim)
 
 ## Statistics
 
-- **Languages**: 16 (ar, bn, bs, en, es, fa, ha, hi, id, pt, so, sw, th, ur, yo, zh)
+- **Languages**: 20 (ar, bn, bs, en, es, fa, fr, ha, hi, id, pt, ru, so, sw, ta, th, tr, ur, yo, zh)
 - **Categories**: 132 supplication categories
 - **Audio**: 397 Opus recordings — 131 category-level + 266 individual-dua files
 - **Word timestamps**: 396 `.wbw.json` files (265 individual + 131 category), one per audio file
