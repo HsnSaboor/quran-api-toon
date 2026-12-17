@@ -40,7 +40,7 @@ Each file is a `.toon` file containing a JSON object with native topic entries.
 ## CDN Usage
 
 ```
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/topics/topics-{lang}.toon
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/topics/topics-{lang}.toon
 ```
 
 ## Usage Examples

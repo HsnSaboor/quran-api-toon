@@ -61,7 +61,7 @@ pages[604]{page,juz}:
 ## CDN Usage
 
 ```
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/info.toon
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/info.toon
 ```
 
 ## Usage Examples

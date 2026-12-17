@@ -94,7 +94,7 @@ mutradif[3006]{id,mid,a,w,d,s,hw,aw,ay,ta}:
 Access any language directly via jsDelivr CDN:
 
 ```
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/mutradif/mutradif_{lang}.toon
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/mutradif/mutradif_{lang}.toon
 ```
 
 Where `{lang}` is one of: `bn`, `de`, `en`, `es`, `fa`, `fr`, `hi`, `id`, `ru`, `tr`, `ur`, `zh` (12 languages).
@@ -105,7 +105,7 @@ Where `{lang}` is one of: `bn`, `de`, `en`, `es`, `fa`, `fr`, `hi`, `id`, `ru`, 
 
 ```javascript
 // Fetch English Mutradif data
-const res = await fetch('https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/mutradif/mutradif_en.toon');
+const res = await fetch('https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/mutradif/mutradif_en.toon');
 const text = await res.text();
 
 // Parse TOON lines

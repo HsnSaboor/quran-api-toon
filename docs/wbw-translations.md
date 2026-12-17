@@ -33,7 +33,7 @@ All files are JSON format (not `.toon`) for simpler word-level array nesting.
 ## CDN Usage
 
 ```
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/wbw_translations/{lang}.json
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/wbw_translations/{lang}.json
 ```
 
 ## Usage Examples

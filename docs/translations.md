@@ -7,7 +7,7 @@ The `translations` resource provides meaning translations of the Quran in 100+ l
 
 > ⚠️ **Getting Latest Translations**: Use `@main` branch when fetching via jsDelivr:
 > ```
-> https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/translations/{slug}/pages/{page}.toon
+> https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/translations/{slug}/pages/{page}.toon
 > ```
 > 
 > Translation content is regularly updated. Always pin to a specific version/release for production to avoid unexpected changes.

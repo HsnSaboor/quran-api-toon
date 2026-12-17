@@ -7,7 +7,7 @@ The `quran` resource provides the Arabic text of the Holy Quran. It is optimized
 
 > ⚠️ **For Latest Data**: Use `@main` branch when fetching via jsDelivr:
 > ```
-> https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/quran/pages/{page}.toon
+> https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/quran/pages/{page}.toon
 > ```
 
 ## Structure

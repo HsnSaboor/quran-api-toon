@@ -13,26 +13,26 @@ https://cdn.jsdelivr.net/gh/{user}/{repo}@{version}/{path}
 For this repository:
 
 ```
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/{path}
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/{path}
 ```
 
 ## Version Strategies
 
 ### `@main` (Always Latest)
 ```http
-GET /gh/saboor/quran-api-toon@main/info.toon
+GET /gh/HsnSaboor/quran-api-toon@main/info.toon
 ```
 Use during development. Data reflects the latest commit on the main branch. Note: CDN propagation may take a few minutes after a commit.
 
 ### `@commit-hash` (Pinned)
 ```http
-GET /gh/saboor/quran-api-toon@a1b2c3d4e5/info.toon
+GET /gh/HsnSaboor/quran-api-toon@a1b2c3d4e5/info.toon
 ```
 Pin to a specific commit for production. Ensures deterministic behavior.
 
 ### `@release-tag`
 ```http
-GET /gh/saboor/quran-api-toon@v1.0.0/info.toon
+GET /gh/HsnSaboor/quran-api-toon@v1.0.0/info.toon
 ```
 Use tagged releases. Check the [releases page](https://github.com/saboorsohaib/quran-api-toon/releases) for available tags.
 
@@ -61,9 +61,9 @@ Use tagged releases. Check the [releases page](https://github.com/saboorsohaib/q
 ### Fetch Quran text, translation, and mutradif spans for page 1
 ```javascript
 const [arabic, translation, spans] = await Promise.all([
-  fetch('https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/quran/pages/1.toon'),
-  fetch('https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/translations/spanish-garcia/pages/1.toon'),
-  fetch('https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/mutradif_spans/spanish-garcia/pages/1.toon'),
+  fetch('https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/quran/pages/1.toon'),
+  fetch('https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/translations/spanish-garcia/pages/1.toon'),
+  fetch('https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/mutradif_spans/spanish-garcia/pages/1.toon'),
 ]);
 // spans file: `spans[N]{s,a,sp}:` — one row per ayah on the page.
 // Each link: [ar0,ar1,aw,ts,te,tt,mid,wid]; highlight text.slice(ts,te);
@@ -73,7 +73,7 @@ const [arabic, translation, spans] = await Promise.all([
 ### Fetch recitation timing and audio
 ```javascript
 const timing = await fetch(
-  'https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/recitations/1/pages/1.toon'
+  'https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/recitations/1/pages/1.toon'
 );
 
 const audioUrl = 'https://cdn.jsdelivr.net/gh/zaibihsn/recitation-all@abdul-basit-abdul-samad-mujawwad-hafs-949/001001.opus';

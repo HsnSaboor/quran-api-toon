@@ -5,13 +5,13 @@
 ```javascript
 // 1. Load the index
 const info = parseToon(await (await fetch(
-  'https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/info.toon'
+  'https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/info.toon'
 )).text());
 
 // 2. Fetch page 1 (Al-Fatiha) in Arabic + English
 const [arabic, english] = await Promise.all(
   ['quran', 'translations/eng-abdelhaleem'].map(cat =>
-    fetch(`https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/${cat}/pages/1.toon`)
+    fetch(`https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/${cat}/pages/1.toon`)
       .then(r => r.text())
   )
 );
@@ -22,30 +22,30 @@ const [arabic, english] = await Promise.all(
 ### 1. Get the navigation index
 `info.toon` maps surahs, juz, and pages:
 ```
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/info.toon
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/info.toon
 ```
 
 ### 2. Fetch a page of Quran text
 Pages are numbered 1-604 matching the Madani Mushaf:
 ```
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/quran/pages/{page}.toon
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/quran/pages/{page}.toon
 ```
 
 ### 3. Add a translation
 Find the slug from `translations.toon`, then:
 ```
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/translations/{slug}/pages/{page}.toon
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/translations/{slug}/pages/{page}.toon
 ```
 
 ### 4. Add audio sync
 Find the reciter ID from `recitations.toon`, then:
 ```
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/recitations/{id}/pages/{page}.toon
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/recitations/{id}/pages/{page}.toon
 ```
 
 ### 5. Add tajweed coloring
 ```
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/tajweed/pages/{page}.toon
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/tajweed/pages/{page}.toon
 ```
 
 ## Architecture Decision

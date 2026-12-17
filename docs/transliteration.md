@@ -35,7 +35,7 @@ There is no schema header line; the format is implicitly `{c},{v},{transliterati
 ## CDN Usage
 
 ```
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/transliteration/{scheme}.toon
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/transliteration/{scheme}.toon
 ```
 
 ## Usage Examples

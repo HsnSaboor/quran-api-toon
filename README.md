@@ -5,7 +5,7 @@ A comprehensive, page-optimized Quran data repository delivering text, translati
 ## Quick Start
 
 ```javascript
-const BASE = 'https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main';
+const BASE = 'https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main';
 
 const info = await fetch(`${BASE}/info.toon`).then(r => r.text());
 const page = await fetch(`${BASE}/quran/pages/1.toon`).then(r => r.text());
@@ -98,7 +98,7 @@ The `.toon` format achieves **50–82% smaller payloads** than JSON by declaring
 ## CDN
 
 ```
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/{category}/{...}/pages/{page}.toon
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/{category}/{...}/pages/{page}.toon
 ```
 
 Use `@main` for latest or pin to a [release](https://github.com/saboorsohaib/quran-api-toon/releases) for production.

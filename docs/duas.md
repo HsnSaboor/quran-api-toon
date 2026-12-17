@@ -48,7 +48,7 @@ member duas in file order; unspoken gap leaders between members are
 deliberately untranscribed, so word timings skip over those gaps.
 
 ```
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/duas/dua_audio/22.wbw.json
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/duas/dua_audio/22.wbw.json
 ```
 
 ## Schema
@@ -73,7 +73,7 @@ Each category has:
 ## CDN Usage
 
 ```
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/duas/duas/husn_{lang}.toon
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/duas/duas/husn_{lang}.toon
 ```
 
 ## Usage Examples

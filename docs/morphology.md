@@ -87,9 +87,9 @@ Per-chapter detailed HTML analysis for each word, including:
 ## CDN Usage
 
 ```
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/morphology/{dataset}.toon
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/morphology/word_summaries/{chapter}.toon
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/morphology/word_summaries_{lang}/{chapter}.toon
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/morphology/{dataset}.toon
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/morphology/word_summaries/{chapter}.toon
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/morphology/word_summaries_{lang}/{chapter}.toon
 ```
 
 ## Usage Examples

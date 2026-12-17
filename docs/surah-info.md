@@ -39,7 +39,7 @@ surah_info[114]{id,text,short_text}:
 ## CDN Usage
 
 ```
-https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/surah/{lang}.toon
+https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/surah/{lang}.toon
 ```
 
 ## Usage Examples
