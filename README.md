@@ -37,7 +37,7 @@ const page = await fetch(`${BASE}/quran/pages/1.toon`).then(r => r.text());
 | 13 | **Tajweed** | [Guide](docs/tajweed.md) | Rule-based coloring (ham_wasl, ghunnah, madda, etc.) |
 | 14 | **Transliteration** | [Guide](docs/transliteration.md) | **4 schemes** — normal, syllables, simple/advanced tajweed |
 | 15 | **Word-by-Word** | [Guide](docs/wbw-translations.md) | **22 languages** — per-word translations in JSON |
-| 16 | **Morphology** | [Guide](docs/morphology.md) | Roots, verb conjugations, per-chapter analysis |
+| 16 | **Morphology** | [Guide](docs/morphology.md) | Roots, verb conjugations, per-chapter analysis — word summaries in **11 languages** |
 | 17 | **Mutashabihat** | [Guide](docs/mutashabihat.md) | Similar verses for Hifz memorization |
 | 18 | **Mutradif** | [Guide](docs/mutradif.md) | Synonym differentiation (12 languages) |
 | 19 | **Mutradif Spans** | [Guide](docs/mutradif-spans.md) | Per-ayah highlight spans, 85 editions × 604 pages (10 langs) |
@@ -71,6 +71,8 @@ transliteration/{scheme}.toon      # 4 transliteration schemes
 wbw_translations/{lang}.json       # 22 word-by-word translations
 
 morphology/                        # 5 datasets + 114 word summaries
+morphology/word_summaries_{lang}/  # word summaries in ar, bn, fr, hi, id, ru, ta, tr, ur, zh
+morphology/i18n/                   # translation catalogs, ordinals, glossaries and build tooling
 mutashabihat/                      # Similar verses index & data
 mutradif/                          # Synonym differentiation (12 langs)
 mutradif_spans/{slug}/pages/{1..604}.toon  # Per-ayah highlight spans (85 editions, 10 langs)

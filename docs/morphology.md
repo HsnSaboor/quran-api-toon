@@ -13,6 +13,35 @@ The `morphology` resource provides detailed morphological analysis of Quranic wo
 | `word_verbs.toon` | 41,543 | Verb conjugations (perfect, imperfect, imperative, participles, verbal noun) |
 | `words_with_same_root.toon` | 1,652 | Root-based grouping of all word occurrences |
 | `word_summaries/{1..114}.toon` | 114 files | Per-chapter grammatical summaries for each word |
+| `word_summaries_{lang}/{1..114}.toon` | 10 × 114 files | Translated word summaries, identical keys and structure |
+
+### Translated word summaries
+
+The English word summaries are generated from a closed catalog of 1,588
+sentence templates, which are translated once per language and expanded
+back over the whole corpus. Every translated directory has the same 114
+chapter files and all 77,429 entries with the same `{surah}:{verse}:{word}`
+keys as the English source.
+
+| Language | Code | Directory |
+|---|---|---|
+| العربية (Arabic) | `ar` | `morphology/word_summaries_ar/` |
+| اردو (Urdu) | `ur` | `morphology/word_summaries_ur/` |
+| Bahasa Indonesia | `id` | `morphology/word_summaries_id/` |
+| Türkçe (Turkish) | `tr` | `morphology/word_summaries_tr/` |
+| Français (French) | `fr` | `morphology/word_summaries_fr/` |
+| বাংলা (Bengali) | `bn` | `morphology/word_summaries_bn/` |
+| Русский (Russian) | `ru` | `morphology/word_summaries_ru/` |
+| தமிழ் (Tamil) | `ta` | `morphology/word_summaries_ta/` |
+| हिन्दी (Hindi) | `hi` | `morphology/word_summaries_hi/` |
+| 中文 (Chinese) | `zh` | `morphology/word_summaries_zh/` |
+
+The translation catalogs and tooling live in `morphology/i18n/`:
+`templates/<lang>.jsonl` (id → translated template), `ordinals/<lang>.json`,
+`glossary/<lang>.md`, `patterns.en.jsonl` (the English pattern catalog),
+`build.py` (extract/merge/validate/apply) and `check_batch.py`. The Arabic
+terms inside the text and the triliteral-root transliterations are kept as
+in the source; prose, grammar labels and punctuation are localized.
 
 ## Schema
 
@@ -60,6 +89,7 @@ Per-chapter detailed HTML analysis for each word, including:
 ```
 https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/morphology/{dataset}.toon
 https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/morphology/word_summaries/{chapter}.toon
+https://cdn.jsdelivr.net/gh/saboor/quran-api-toon@main/morphology/word_summaries_{lang}/{chapter}.toon
 ```
 
 ## Usage Examples
