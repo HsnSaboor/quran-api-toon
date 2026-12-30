@@ -13,10 +13,10 @@ The `translations` resource provides meaning translations of the Quran in 100+ l
 > Translation content is regularly updated. Always pin to a specific version/release for production to avoid unexpected changes.
 
 ## Statistics (Verified)
-- **Total Translations**: 401
-- **RTL (Right-to-Left)**: 34 (Arabic, Urdu, Persian, Hebrew, Divehi, Dari, Sindhi, Shahmukhi Panjabi, etc.)
-- **LTR (Left-to-Right)**: 367 (English, Turkish, Indonesian, Urdu-Latin, etc.)
-- **With Footnotes**: 43 (high-quality translations with scholarly annotations)
+- **Total Translations**: 340
+- **RTL (Right-to-Left)**: 81 (Arabic, Urdu, Persian, Hebrew, Divehi, Dari, Sindhi, Balochi, Saraiki, Shahmukhi Panjabi, etc.)
+- **LTR (Left-to-Right)**: 259 (English, Turkish, Indonesian, Urdu-Latin, etc.)
+- **With Footnotes**: 41 (high-quality translations with scholarly annotations)
 
 ## Structure
 Files are located at: `translations/{slug}/pages/{1..604}.toon`
@@ -38,8 +38,8 @@ quran[{size}]{c,v,t,f}:
 
 **Index File (`translations.toon`) Schema:**
 ```toon
-translations[{size}]{no,id,name,author,lang,dir,path,has_footnotes}:
-  {serial},{slug},{name},{author},{lang},{direction},{path},{has_footnotes_boolean}
+translations[{size}]{no,id,name,author,lang,script,dir,path,has_footnotes}:
+  {serial},{slug},{name},{author},{lang},{script},{direction},{path},{has_footnotes_boolean}
 ```
 
 *Note: The content file structure is identical to the Quran text file, making the parsing logic reusable.*

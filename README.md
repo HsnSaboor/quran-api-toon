@@ -28,7 +28,7 @@ const page = await fetch(`${BASE}/quran/pages/1.toon`).then(r => r.text());
 | # | Resource | Docs | Description |
 |---|----------|------|-------------|
 | 6 | **Quran Text** | [Guide](docs/quran.md) | Uthmani script, tajweed glyphs. 1 edition |
-| 7 | **Translations** | [Guide](docs/translations.md) | **401 editions** in 100+ languages, 43 with footnotes |
+| 7 | **Translations** | [Guide](docs/translations.md) | **340 editions** in 113 languages, 41 with footnotes |
 | 8 | **Tafsirs** | [Guide](docs/tafsirs.md) | **176 exegesis editions** with HTML formatting |
 | 9 | **Recitations** | [Guide](docs/recitations.md) | **24 reciters** — word-level timing & audio sync |
 | 10 | **Reciters List** | [List](docs/reciters.md) | Full reciter table with IDs, styles, audio types |
@@ -41,9 +41,9 @@ const page = await fetch(`${BASE}/quran/pages/1.toon`).then(r => r.text());
 | 17 | **Mutashabihat** | [Guide](docs/mutashabihat.md) | Similar verses for Hifz memorization |
 | 18 | **Mutradif** | [Guide](docs/mutradif.md) | Synonym differentiation (12 languages) |
 | 19 | **Mutradif Spans** | [Guide](docs/mutradif-spans.md) | Per-ayah highlight spans, 85 editions × 604 pages (10 langs) |
-| 19 | **Topics** | [Guide](docs/topics.md) | Quranic topics index (13 languages) |
-| 20 | **Duas** | [Guide](docs/duas.md) | Hisnul Muslim supplications (20 languages, audio) |
-| 21 | **Data Scripts** | [Guide](docs/data-scripts.md) | Python tooling for conversion & maintenance |
+| 20 | **Topics** | [Guide](docs/topics.md) | Quranic topics index (13 languages) |
+| 21 | **Duas** | [Guide](docs/duas.md) | Hisnul Muslim supplications (20 languages, audio) |
+| 22 | **Data Scripts** | [Guide](docs/data-scripts.md) | Python tooling for conversion & maintenance |
 
 ## Repository Structure
 
@@ -54,7 +54,7 @@ quran/pages/{1..604}.toon          # Uthmani Arabic text
 quran/tajweed_glyphs/{1..604}.toon # Tajweed glyph variant
 
 translations.toon                  # Translation editions index
-translations/{slug}/pages/{1..604}.toon  # 401 editions × 604 pages
+translations/{slug}/pages/{1..604}.toon  # 340 editions × 604 pages
 
 tafsirs.toon                       # Tafsir editions index
 tafsirs/{slug}/pages/{1..604}.toon # 176 editions × 604 pages
@@ -101,7 +101,7 @@ The `.toon` format achieves **50–82% smaller payloads** than JSON by declaring
 https://cdn.jsdelivr.net/gh/HsnSaboor/quran-api-toon@main/{category}/{...}/pages/{page}.toon
 ```
 
-Use `@main` for latest or pin to a [release](https://github.com/saboorsohaib/quran-api-toon/releases) for production.
+Use `@main` for latest or pin to a [release](https://github.com/HsnSaboor/quran-api-toon/releases) for production.
 
 ## Integration Examples
 
