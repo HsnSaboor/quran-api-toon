@@ -4,9 +4,9 @@
 The `tafsirs` resource provides exegesis (detailed explanation) of the Quran verses. This includes famous works like Ibn Kathir, Jalalayn, and Tabari.
 
 ## Statistics (Verified)
-- **Total Tafsirs**: 144 (across 36 languages)
-- **RTL (Right-to-Left)**: 90 (Arabic, Urdu, Persian, Kurdish, etc.)
-- **LTR (Left-to-Right)**: 54 (English, Turkish, Indonesian, Russian, French, Chinese, etc.)
+- **Total Tafsirs**: 141 (across 36 languages)
+- **RTL (Right-to-Left)**: 89 (Arabic, Urdu, Persian, Kurdish, etc.)
+- **LTR (Left-to-Right)**: 52 (English, Turkish, Indonesian, Russian, French, Chinese, etc.)
 
 ## Structure
 Files are located at: `tafsirs/{slug}/pages/{1..604}.toon`

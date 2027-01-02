@@ -8,15 +8,15 @@ file is 4–12KB raw (~1–4KB compressed).
 ## Files
 
 ```
-mutradif_spans.toon                        # index: 179 rows (12 langs)
-mutradif_spans/{slug}/pages/{1..604}.toon  # 179 × 604 page files
+mutradif_spans.toon                        # index: 169 rows (12 langs)
+mutradif_spans/{slug}/pages/{1..604}.toon  # 169 × 604 page files
 ```
 
 Index schema:
 
 ```toon
-mutradif_spans[179]{slug,lang,n_ayah,n_span,method,version}:
-  spanish-garcia,es,6236,77429,wbw-exact+difflib-transfer+proportional,1
+mutradif_spans[169]{slug,lang,n_ayah,n_span,method,version}:
+  spanish-melara,es,6236,77429,wbw-exact+difflib-transfer+proportional,1
 ```
 
 Per-page schema (header count varies by page, e.g. `spans[7]` on page 1):
