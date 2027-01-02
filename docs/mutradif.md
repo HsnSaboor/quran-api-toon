@@ -12,7 +12,7 @@ Each entry includes:
 - All Quranic verse cross-references (`ay`) and occurrence frequency (`ta`).
 - **Companion resource**: [Mutradif Spans](mutradif-spans.md) — per-ayah,
   per-edition highlight offsets (`mutradif_spans/{slug}/pages/{page}.toon`,
-  179 editions × 604 pages, 12 langs) linking translation substrings back to
+  169 editions × 604 pages, 12 langs) linking translation substrings back to
   these concept entries via `mid`/`wid`.
 
 ---
