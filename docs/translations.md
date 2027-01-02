@@ -13,10 +13,10 @@ The `translations` resource provides meaning translations of the Quran in 100+ l
 > Translation content is regularly updated. Always pin to a specific version/release for production to avoid unexpected changes.
 
 ## Statistics (Verified)
-- **Total Translations**: 340
+- **Total Translations**: 365 (across 116 languages)
 - **RTL (Right-to-Left)**: 81 (Arabic, Urdu, Persian, Hebrew, Divehi, Dari, Sindhi, Balochi, Saraiki, Shahmukhi Panjabi, etc.)
-- **LTR (Left-to-Right)**: 259 (English, Turkish, Indonesian, Urdu-Latin, etc.)
-- **With Footnotes**: 41 (high-quality translations with scholarly annotations)
+- **LTR (Left-to-Right)**: 284 (English, Turkish, Indonesian, Urdu-Latin, etc.)
+- **With Footnotes**: 62 (high-quality translations with scholarly annotations)
 
 ## Structure
 Files are located at: `translations/{slug}/pages/{1..604}.toon`

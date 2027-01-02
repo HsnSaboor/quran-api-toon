@@ -6,8 +6,8 @@ The `wbw_translations` resource provides word-by-word (WBW) translations of the 
 
 ## Statistics
 
-- **Languages**: 22
-- **Languages included**: bn (Bengali), ce (Chechen), de (German), dv (Divehi), en (English), fa (Persian), fr (French), hi (Hindi), id (Indonesian), ml (Malayalam), ml_lalithasaram (Malayalam Lalithasaram), ru (Russian), sd (Sindhi), sign (Sign Language), sq (Albanian), ta (Tamil), tr (Turkish), ur (Urdu), zh_pinyin (Chinese Pinyin), zh_simplified (Simplified Chinese), zh_traditional (Traditional Chinese), zh_zhuyin (Chinese Zhuyin)
+- **Languages**: 23
+- **Languages included**: bn (Bengali), ce (Chechen), de (German), dv (Divehi), en (English), fa (Persian), fr (French), hi (Hindi), id (Indonesian), ml (Malayalam), ml_lalithasaram (Malayalam Lalithasaram), ps (Pashto), ru (Russian), sd (Sindhi), sign (Sign Language), sq (Albanian), ta (Tamil), tr (Turkish), ur (Urdu), zh_pinyin (Chinese Pinyin), zh_simplified (Simplified Chinese), zh_traditional (Traditional Chinese), zh_zhuyin (Chinese Zhuyin)
 
 ## Structure
 

@@ -4,9 +4,9 @@
 The `tafsirs` resource provides exegesis (detailed explanation) of the Quran verses. This includes famous works like Ibn Kathir, Jalalayn, and Tabari.
 
 ## Statistics (Verified)
-- **Total Tafsirs**: 176
-- **RTL (Right-to-Left)**: 150 (Arabic, Urdu, Persian, etc.)
-- **LTR (Left-to-Right)**: 26 (English, Turkish, Indonesian, etc.)
+- **Total Tafsirs**: 144 (across 36 languages)
+- **RTL (Right-to-Left)**: 90 (Arabic, Urdu, Persian, Kurdish, etc.)
+- **LTR (Left-to-Right)**: 54 (English, Turkish, Indonesian, Russian, French, Chinese, etc.)
 
 ## Structure
 Files are located at: `tafsirs/{slug}/pages/{1..604}.toon`
@@ -22,8 +22,8 @@ tafsir[{size}]{c,v,t}:
 
 **Index File (`tafsirs.toon`) Schema:**
 ```toon
-tafsirs[{size}]{no,id,name,author,lang,dir,path}:
-  {serial},{slug},{name},{author},{lang},{direction},{path}
+tafsirs[{size}]{no,id,name,author,lang,script,dir,path}:
+  {serial},{slug},{name},{author},{lang},{script},{direction},{path}
 ```
 
 *Note: Tafsir text can be very long and now supports rich HTML formatting (headers, bolding, etc.) for better readability.*

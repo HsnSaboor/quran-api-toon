@@ -28,19 +28,19 @@ const page = await fetch(`${BASE}/quran/pages/1.toon`).then(r => r.text());
 | # | Resource | Docs | Description |
 |---|----------|------|-------------|
 | 6 | **Quran Text** | [Guide](docs/quran.md) | Uthmani script, tajweed glyphs. 1 edition |
-| 7 | **Translations** | [Guide](docs/translations.md) | **340 editions** in 113 languages, 41 with footnotes |
-| 8 | **Tafsirs** | [Guide](docs/tafsirs.md) | **176 exegesis editions** with HTML formatting |
+| 7 | **Translations** | [Guide](docs/translations.md) | **365 editions** in 116 languages, 62 with footnotes |
+| 8 | **Tafsirs** | [Guide](docs/tafsirs.md) | **144 exegesis editions** in 36 languages with HTML formatting |
 | 9 | **Recitations** | [Guide](docs/recitations.md) | **24 reciters** — word-level timing & audio sync |
 | 10 | **Reciters List** | [List](docs/reciters.md) | Full reciter table with IDs, styles, audio types |
 | 11 | **Audio Highlighting** | [Guide](docs/audio_highlighting.md) | Implement karaoke-style word highlighting |
 | 12 | **Surah Info** | [Guide](docs/surah-info.md) | **16 languages** — introductions & background |
 | 13 | **Tajweed** | [Guide](docs/tajweed.md) | Rule-based coloring (ham_wasl, ghunnah, madda, etc.) |
 | 14 | **Transliteration** | [Guide](docs/transliteration.md) | **4 schemes** — normal, syllables, simple/advanced tajweed |
-| 15 | **Word-by-Word** | [Guide](docs/wbw-translations.md) | **22 languages** — per-word translations in JSON |
+| 15 | **Word-by-Word** | [Guide](docs/wbw-translations.md) | **23 languages** — per-word translations in JSON |
 | 16 | **Morphology** | [Guide](docs/morphology.md) | Roots, verb conjugations, per-chapter analysis — word summaries in **11 languages** |
 | 17 | **Mutashabihat** | [Guide](docs/mutashabihat.md) | Similar verses for Hifz memorization |
 | 18 | **Mutradif** | [Guide](docs/mutradif.md) | Synonym differentiation (12 languages) |
-| 19 | **Mutradif Spans** | [Guide](docs/mutradif-spans.md) | Per-ayah highlight spans, 85 editions × 604 pages (10 langs) |
+| 19 | **Mutradif Spans** | [Guide](docs/mutradif-spans.md) | Per-ayah highlight spans, **179 editions** × 604 pages (12 langs) |
 | 20 | **Topics** | [Guide](docs/topics.md) | Quranic topics index (13 languages) |
 | 21 | **Duas** | [Guide](docs/duas.md) | Hisnul Muslim supplications (20 languages, audio) |
 | 22 | **Data Scripts** | [Guide](docs/data-scripts.md) | Python tooling for conversion & maintenance |
@@ -54,10 +54,11 @@ quran/pages/{1..604}.toon          # Uthmani Arabic text
 quran/tajweed_glyphs/{1..604}.toon # Tajweed glyph variant
 
 translations.toon                  # Translation editions index
-translations/{slug}/pages/{1..604}.toon  # 340 editions × 604 pages
+api_translations.json              # Translation editions index (JSON, 365 editions)
+translations/{slug}/pages/{1..604}.toon  # 365 editions × 604 pages
 
 tafsirs.toon                       # Tafsir editions index
-tafsirs/{slug}/pages/{1..604}.toon # 176 editions × 604 pages
+tafsirs/{slug}/pages/{1..604}.toon # 144 editions × 604 pages
 
 surah.toon                         # Surah info language index
 surah/{lang}.toon                  # 114 surah intros per language
@@ -68,19 +69,17 @@ recitations/{id}/pages/{1..604}.toon   # Word timing data
 tajweed/pages/{1..604}.toon        # Tajweed rule mapping
 
 transliteration/{scheme}.toon      # 4 transliteration schemes
-wbw_translations/{lang}.json       # 22 word-by-word translations
+wbw_translations/{lang}.json       # 23 word-by-word translations
 
 morphology/                        # 5 datasets + 114 word summaries
 morphology/word_summaries_{lang}/  # word summaries in ar, bn, fr, hi, id, ru, ta, tr, ur, zh
 morphology/i18n/                   # translation catalogs, ordinals, glossaries and build tooling
 mutashabihat/                      # Similar verses index & data
 mutradif/                          # Synonym differentiation (12 langs)
-mutradif_spans/{slug}/pages/{1..604}.toon  # Per-ayah highlight spans (85 editions, 10 langs)
+mutradif_spans/{slug}/pages/{1..604}.toon  # Per-ayah highlight spans (179 editions, 12 langs)
 mutradif_spans.toon                # Spans index
 topics/                            # Quranic topics (13 langs)
 duas/                              # Hisnul Muslim (20 langs, audio)
-
-info.toon                          # Navigation backbone
 ```
 
 ## Why `.toon`?

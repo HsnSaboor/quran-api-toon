@@ -8,15 +8,15 @@ file is 4–12KB raw (~1–4KB compressed).
 ## Files
 
 ```
-mutradif_spans.toon                        # index: 85 rows
-mutradif_spans/{slug}/pages/{1..604}.toon  # 85 × 604 page files
+mutradif_spans.toon                        # index: 179 rows (12 langs)
+mutradif_spans/{slug}/pages/{1..604}.toon  # 179 × 604 page files
 ```
 
 Index schema:
 
 ```toon
-mutradif_spans[55]{slug,lang,n_ayah,n_span,method,version}:
-  spanish-garcia,es,6236,77429,"wbw-exact+difflib-transfer+proportional",1
+mutradif_spans[179]{slug,lang,n_ayah,n_span,method,version}:
+  spanish-garcia,es,6236,77429,wbw-exact+difflib-transfer+proportional,1
 ```
 
 Per-page schema (header count varies by page, e.g. `spans[7]` on page 1):
@@ -79,11 +79,8 @@ Partial editions use `[]` gap rows per the `hindi-taqi-usmani` precedent.
 
 ## Verification
 
-- All 85 × 604 page files: header count matches rows; per-slug union =
-  index `n_ayah` (6236, or fewer for partial editions with `[]` gap rows).
-- 6.57M links total (4.25M waves 1–9 + 2.32M Urdu wave);
-  `tt == text[ts:te]` holds on all fully scanned editions;
-  `ar` within morphology bounds; no newlines in `tt`.
+- All 179 × 604 page files (across 12 languages: `bn`, `de`, `en`, `es`, `fa`, `fr`, `hi`, `id`, `ru`, `tr`, `ur`, `zh`): header count matches rows; per-slug union = index `n_ayah` (6236, or fewer for partial editions with `[]` gap rows).
+- 13.85M links total (`13,846,684` indexed spans); `tt == text[ts:te]` holds on all fully scanned editions; `ar` within morphology bounds; no newlines in `tt`.
 - `~34%` of links carry `mid,wid > 0`.
 
 ## App usage
